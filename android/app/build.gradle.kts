@@ -7,11 +7,11 @@ val apiBase = (findProperty("salesbridgeApiBase") as String?)?.trimEnd('/') ?: "
 val authEmulator = (findProperty("salesbridgeAuthEmulator") as String?)?.trimEnd('/') ?: ""
 
 android {
-    namespace = "com.salesbridge.hub"
+    namespace = "com.rbit.apps.salesbridgehub"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.salesbridge.hub"
+        applicationId = "com.rbit.apps.salesbridgehub"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

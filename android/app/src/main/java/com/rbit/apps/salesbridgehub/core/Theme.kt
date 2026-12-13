@@ -1,4 +1,4 @@
-package com.salesbridge.hub.core
+package com.rbit.apps.salesbridgehub.core
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography

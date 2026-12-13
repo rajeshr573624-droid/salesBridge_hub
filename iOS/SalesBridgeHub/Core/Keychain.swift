@@ -3,7 +3,7 @@ import Security
 
 /// Small wrapper over the Keychain for the sign-in refresh token.
 enum Keychain {
-    private static let service = Bundle.main.bundleIdentifier ?? "com.salesbridge"
+    private static let service = Bundle.main.bundleIdentifier ?? "com.rbit.apps"
 
     static func get(_ key: String) -> String? {
         let query: [String: Any] = [

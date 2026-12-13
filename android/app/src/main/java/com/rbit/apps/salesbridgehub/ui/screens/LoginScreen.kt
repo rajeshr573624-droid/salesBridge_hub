@@ -1,4 +1,4 @@
-package com.salesbridge.hub.ui.screens
+package com.rbit.apps.salesbridgehub.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -42,14 +42,14 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.salesbridge.hub.core.Auth
-import com.salesbridge.hub.core.ErrorBox
-import com.salesbridge.hub.core.PrimaryButton
-import com.salesbridge.hub.core.SB
-import com.salesbridge.hub.core.LightStatusBarIcons
-import com.salesbridge.hub.core.SBTextField
-import com.salesbridge.hub.core.SecondaryButton
-import com.salesbridge.hub.ui.toast
+import com.rbit.apps.salesbridgehub.core.Auth
+import com.rbit.apps.salesbridgehub.core.ErrorBox
+import com.rbit.apps.salesbridgehub.core.PrimaryButton
+import com.rbit.apps.salesbridgehub.core.SB
+import com.rbit.apps.salesbridgehub.core.LightStatusBarIcons
+import com.rbit.apps.salesbridgehub.core.SBTextField
+import com.rbit.apps.salesbridgehub.core.SecondaryButton
+import com.rbit.apps.salesbridgehub.ui.toast
 import kotlinx.coroutines.launch
 
 @Composable

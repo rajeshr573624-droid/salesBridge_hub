@@ -1,8 +1,8 @@
-package com.salesbridge.hub.core
+package com.rbit.apps.salesbridgehub.core
 
 import android.content.Context
 import android.content.SharedPreferences
-import com.salesbridge.hub.BuildConfig
+import com.rbit.apps.salesbridgehub.BuildConfig
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

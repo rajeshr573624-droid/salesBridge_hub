@@ -1,14 +1,14 @@
-package com.salesbridge.hub.data
+package com.rbit.apps.salesbridgehub.data
 
-import com.salesbridge.hub.core.Api
-import com.salesbridge.hub.core.bool
-import com.salesbridge.hub.core.int
-import com.salesbridge.hub.core.intOrNull
-import com.salesbridge.hub.core.mapObjects
-import com.salesbridge.hub.core.num
-import com.salesbridge.hub.core.numOrNull
-import com.salesbridge.hub.core.str
-import com.salesbridge.hub.core.strOrNull
+import com.rbit.apps.salesbridgehub.core.Api
+import com.rbit.apps.salesbridgehub.core.bool
+import com.rbit.apps.salesbridgehub.core.int
+import com.rbit.apps.salesbridgehub.core.intOrNull
+import com.rbit.apps.salesbridgehub.core.mapObjects
+import com.rbit.apps.salesbridgehub.core.num
+import com.rbit.apps.salesbridgehub.core.numOrNull
+import com.rbit.apps.salesbridgehub.core.str
+import com.rbit.apps.salesbridgehub.core.strOrNull
 import org.json.JSONArray
 import org.json.JSONObject
 

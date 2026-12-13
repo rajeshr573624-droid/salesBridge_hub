@@ -1,4 +1,4 @@
-package com.salesbridge.hub.ui.screens
+package com.rbit.apps.salesbridgehub.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
@@ -17,14 +17,14 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.salesbridge.hub.BuildConfig
-import com.salesbridge.hub.core.Badge
-import com.salesbridge.hub.core.MoneyRow
-import com.salesbridge.hub.core.SB
-import com.salesbridge.hub.core.SBCard
-import com.salesbridge.hub.core.SBScreen
-import com.salesbridge.hub.core.SecondaryButton
-import com.salesbridge.hub.ui.LocalHub
+import com.rbit.apps.salesbridgehub.BuildConfig
+import com.rbit.apps.salesbridgehub.core.Badge
+import com.rbit.apps.salesbridgehub.core.MoneyRow
+import com.rbit.apps.salesbridgehub.core.SB
+import com.rbit.apps.salesbridgehub.core.SBCard
+import com.rbit.apps.salesbridgehub.core.SBScreen
+import com.rbit.apps.salesbridgehub.core.SecondaryButton
+import com.rbit.apps.salesbridgehub.ui.LocalHub
 
 @Composable
 fun ProfileScreen() {

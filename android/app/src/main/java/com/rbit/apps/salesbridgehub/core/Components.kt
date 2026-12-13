@@ -1,4 +1,4 @@
-package com.salesbridge.hub.core
+package com.rbit.apps.salesbridgehub.core
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background

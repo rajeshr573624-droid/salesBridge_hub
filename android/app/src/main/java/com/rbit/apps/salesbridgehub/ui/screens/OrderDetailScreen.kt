@@ -1,4 +1,4 @@
-package com.salesbridge.hub.ui.screens
+package com.rbit.apps.salesbridgehub.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -39,27 +39,27 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.salesbridge.hub.core.Badge
-import com.salesbridge.hub.core.ErrorBox
-import com.salesbridge.hub.core.GroupedRow
-import com.salesbridge.hub.core.Loading
-import com.salesbridge.hub.core.MoneyRow
-import com.salesbridge.hub.core.PrimaryButton
-import com.salesbridge.hub.core.SB
-import com.salesbridge.hub.core.SBCard
-import com.salesbridge.hub.core.SBScreen
-import com.salesbridge.hub.core.SecondaryButton
-import com.salesbridge.hub.core.SectionTitle
-import com.salesbridge.hub.core.date
-import com.salesbridge.hub.core.dateTime
-import com.salesbridge.hub.core.inr
-import com.salesbridge.hub.core.rememberLoad
-import com.salesbridge.hub.data.OrderStatus
-import com.salesbridge.hub.data.Sb
-import com.salesbridge.hub.data.methodLabel
-import com.salesbridge.hub.ui.LocalHub
-import com.salesbridge.hub.ui.Route
-import com.salesbridge.hub.ui.toast
+import com.rbit.apps.salesbridgehub.core.Badge
+import com.rbit.apps.salesbridgehub.core.ErrorBox
+import com.rbit.apps.salesbridgehub.core.GroupedRow
+import com.rbit.apps.salesbridgehub.core.Loading
+import com.rbit.apps.salesbridgehub.core.MoneyRow
+import com.rbit.apps.salesbridgehub.core.PrimaryButton
+import com.rbit.apps.salesbridgehub.core.SB
+import com.rbit.apps.salesbridgehub.core.SBCard
+import com.rbit.apps.salesbridgehub.core.SBScreen
+import com.rbit.apps.salesbridgehub.core.SecondaryButton
+import com.rbit.apps.salesbridgehub.core.SectionTitle
+import com.rbit.apps.salesbridgehub.core.date
+import com.rbit.apps.salesbridgehub.core.dateTime
+import com.rbit.apps.salesbridgehub.core.inr
+import com.rbit.apps.salesbridgehub.core.rememberLoad
+import com.rbit.apps.salesbridgehub.data.OrderStatus
+import com.rbit.apps.salesbridgehub.data.Sb
+import com.rbit.apps.salesbridgehub.data.methodLabel
+import com.rbit.apps.salesbridgehub.ui.LocalHub
+import com.rbit.apps.salesbridgehub.ui.Route
+import com.rbit.apps.salesbridgehub.ui.toast
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)

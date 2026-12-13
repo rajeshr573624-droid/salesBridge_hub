@@ -1,6 +1,6 @@
-package com.salesbridge.hub.core
+package com.rbit.apps.salesbridgehub.core
 
-import com.salesbridge.hub.BuildConfig
+import com.rbit.apps.salesbridgehub.BuildConfig
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray

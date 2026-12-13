@@ -1,4 +1,4 @@
-package com.salesbridge.hub.ui.screens
+package com.rbit.apps.salesbridgehub.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -36,22 +36,22 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.salesbridge.hub.core.Badge
-import com.salesbridge.hub.core.ChipsRow
-import com.salesbridge.hub.core.GroupedRow
-import com.salesbridge.hub.core.HeroCard
-import com.salesbridge.hub.core.SB
-import com.salesbridge.hub.core.SBCard
-import com.salesbridge.hub.core.SBScreen
-import com.salesbridge.hub.core.SectionTitle
-import com.salesbridge.hub.core.date
-import com.salesbridge.hub.core.dayKey
-import com.salesbridge.hub.core.inr
-import com.salesbridge.hub.core.loadState
-import com.salesbridge.hub.core.rememberLoad
-import com.salesbridge.hub.data.Sb
-import com.salesbridge.hub.ui.LocalHub
-import com.salesbridge.hub.ui.Route
+import com.rbit.apps.salesbridgehub.core.Badge
+import com.rbit.apps.salesbridgehub.core.ChipsRow
+import com.rbit.apps.salesbridgehub.core.GroupedRow
+import com.rbit.apps.salesbridgehub.core.HeroCard
+import com.rbit.apps.salesbridgehub.core.SB
+import com.rbit.apps.salesbridgehub.core.SBCard
+import com.rbit.apps.salesbridgehub.core.SBScreen
+import com.rbit.apps.salesbridgehub.core.SectionTitle
+import com.rbit.apps.salesbridgehub.core.date
+import com.rbit.apps.salesbridgehub.core.dayKey
+import com.rbit.apps.salesbridgehub.core.inr
+import com.rbit.apps.salesbridgehub.core.loadState
+import com.rbit.apps.salesbridgehub.core.rememberLoad
+import com.rbit.apps.salesbridgehub.data.Sb
+import com.rbit.apps.salesbridgehub.ui.LocalHub
+import com.rbit.apps.salesbridgehub.ui.Route
 import java.time.LocalDate
 import kotlin.math.roundToInt
 

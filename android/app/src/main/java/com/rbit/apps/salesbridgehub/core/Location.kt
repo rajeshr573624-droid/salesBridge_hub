@@ -1,4 +1,4 @@
-package com.salesbridge.hub.core
+package com.rbit.apps.salesbridgehub.core
 
 import android.Manifest
 import android.annotation.SuppressLint
