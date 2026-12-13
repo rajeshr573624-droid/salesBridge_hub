@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The SalesBridge mark (bridge + shop awning), white on the brand green background. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <group android:scaleX="0.62" android:scaleY="0.62" android:pivotX="80" android:pivotY="80">
+        <path android:pathData="M30,104c14,-34 86,-34 100,0" android:strokeColor="#FFFFFF" android:strokeWidth="12" android:strokeLineCap="round" />
+        <path android:pathData="M42,104v20M118,104v20M80,82v42" android:strokeColor="#D1FAE5" android:strokeWidth="12" android:strokeLineCap="round" />
+        <path android:pathData="M58,52h44l-6,16H64z" android:fillColor="#FFFFFF" />
+    </group>
+</vector>
